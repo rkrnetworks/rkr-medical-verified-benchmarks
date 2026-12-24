@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "RKR Medical — Formal Lean 4 Molecular Docking Reference Solutions on Pasqal Open Drug-Discovery Graphs"
+message: "If you use these formal proofs, please cite this repository."
+authors:
+  - name: "Ravipati Ajay Kumar, RKR Networks LLP"
+license: MIT

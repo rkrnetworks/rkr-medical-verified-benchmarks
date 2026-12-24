@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "RKR Medical: Lean 4 Verified Peptide Vaccine Payloads on MIT OptiVax Benchmarks"
+message: "If you use these verified peptide vaccine payloads or Lean 4 proofs, please cite this release."
+type: software
+authors:
+  - family-names: "Ravipati"
+    given-names: "Ajay Kumar"
+    affiliation: "RKR Networks LLP"
+license: MIT
+date-released: "2026-12-25"
+keywords:
+  - vaccine design
+  - peptide vaccine
+  - HLA population coverage
+  - Lean 4
+  - formal verification
