@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "RKR Medical: Lean 4 Verified NSCLC Lung Cancer Parsimony Trees (KPTracer, Cell 2022)"
+message: "If you use these verified phylogenetic parsimony proofs, please cite this release."
+type: software
+authors:
+  - family-names: "Ravipati"
+    given-names: "Ajay Kumar"
+    affiliation: "RKR Networks LLP"
+license: MIT
+date-released: "2026-12-25"
+keywords:
+  - non-small-cell lung cancer
+  - lineage tracing
+  - maximum parsimony
+  - KPTracer
+  - Cassiopeia
+  - Lean 4
