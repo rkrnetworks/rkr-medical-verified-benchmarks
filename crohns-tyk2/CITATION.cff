@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "RKR Medical: Lean 4 Fixed-Point Metric Audit for Crohn's / IBD TYK2 Binding Free Energy Benchmark (PDB 4GIH)"
+message: "If you use this verified TYK2 free-energy metric audit pack, please cite this release."
+type: software
+authors:
+  - family-names: "Ravipati"
+    given-names: "Ajay Kumar"
+    affiliation: "RKR Networks LLP"
+license: MIT
+date-released: "2026-12-25"
+keywords:
+  - Crohn's disease
+  - inflammatory bowel disease
+  - TYK2
+  - relative binding free energy
+  - OpenFE
+  - quantum mechanics
+  - Lean 4
