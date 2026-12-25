@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "RKR Medical: Lean 4 Verified Molecular Crystal Polymorph & Lattice-Energy Benchmarks (DMC-ICE13 & X23)"
+message: "If you use this verification pack, please cite it as below."
+type: software
+authors:
+  - family-names: "Ravipati"
+    given-names: "Ajay Kumar"
+    affiliation: "RKR Networks LLP"
+license: MIT
