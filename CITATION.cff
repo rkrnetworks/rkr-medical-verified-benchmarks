@@ -7,7 +7,7 @@ authors:
     given-names: "Ajay Kumar"
     affiliation: "RKR Networks LLP"
 license: MIT
-version: 1.4.0
+version: 1.5.0
 date-released: "2026-12-25"
 identifiers:
   - type: doi

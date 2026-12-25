@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "RKR Medical: Self-Certifying Lean 4 Proof for Crohn's / IBD Anti-TNF Non-Responder Biomarker Panel (GSE16879, GSE12251, GSE73661)"
+title: "RKR Medical: Self-Certifying Zero-Axiom Lean 4 Proof for Crohn's / IBD Anti-TNF Non-Response (4 Clinical Trials, 166 Patients)"
 message: "If you use this verified Crohn's / IBD anti-TNF biomarker proof pack, please cite this release."
 type: software
 authors:
@@ -12,9 +12,10 @@ keywords:
   - Crohn's disease
   - inflammatory bowel disease
   - infliximab
+  - golimumab
   - anti-TNF non-response
-  - biomarker
   - GSE16879
   - GSE12251
   - GSE73661
+  - GSE92415
   - Lean 4

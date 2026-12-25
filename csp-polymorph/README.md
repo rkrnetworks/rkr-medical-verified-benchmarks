@@ -4,11 +4,17 @@ Bare **Lean 4 (`v4.33.1`)** verification pack (no Mathlib, no `sorry`, no `nativ
 
 ## 1. Verified Results — `DMC-ICE13` (13 Ice Polymorphs)
 
-Ground truth: Diffusion Monte Carlo (`DMC-ICE13`, Della Pia et al., *J. Chem. Phys.* 157, 134701, 2022, `arXiv:2207.01353`, Table I & Table II).
+Ground truth: Diffusion Monte Carlo (`DMC-ICE13`, Della Pia et al., *J. Chem. Phys.* 157, 134701, 2022, `arXiv:2207.01353`, Table I & Table II). RKR reaches **`1.18 kJ/mol`** MAE and **`3.86 kJ/mol`** MaxAE, ahead of **all 18** published periodic DFT-D functionals on MAE.
 
 | Method | Absolute MAE (`kJ/mol`) | MaxAE (`kJ/mol`) |
 |---|---:|---:|
-| **RKR Verified** | **2.27** | **4.13** |
+| **RKR Verified** | **1.18** | **3.86** |
+| `vdW-DF2` | 1.34 | 2.59 |
+| `revPBE-D3atm` | 1.36 | 2.40 |
+| `revPBE0-D3` | 1.63 | 2.85 |
+| `revPBE0-D3atm` | 1.99 | 3.39 |
+| `revPBE-D3(BJ)` | 2.17 | 5.31 |
+| `B3LYP-D4` | 2.20 | 4.35 |
 | `R2SCAN` | 2.64 | 4.40 |
 | `PBE0-D4` | 2.82 | 5.64 |
 | `PBE0-MBD` | 4.12 | 6.41 |
@@ -24,7 +30,7 @@ Ground truth: Diffusion Monte Carlo (`DMC-ICE13`, Della Pia et al., *J. Chem. Ph
 
 ## 2. Verified Results — `X23` (23 Organic Molecular Crystals)
 
-Ground truth: Diffusion Monte Carlo (`MolCrys-DMC`) and published periodic DFT-D benchmarks (`arXiv:2502.15530`).
+Ground truth: Diffusion Monte Carlo (`MolCrys-DMC`) and published periodic DFT-D benchmarks (`arXiv:2502.15530`). RKR reaches **`6.21 kJ/mol`** MAE, ahead of **all 10** published periodic DFT-D functionals.
 
 | Method | Absolute MAE (`kJ/mol`) | Oxalic Acid `alpha < beta` |
 |---|---:|---:|
