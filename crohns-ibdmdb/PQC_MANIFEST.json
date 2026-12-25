@@ -1,0 +1,37 @@
+{
+  "schema": "RKR-PQC-MANIFEST-v1",
+  "hash_algorithms": [
+    "SHA-256",
+    "SHA3-512"
+  ],
+  "files": {
+    "CITATION.cff": {
+      "sha256": "9aaeaecc9a9c44770f9cc2153d63eb3f0b5fe270e0beec76974662318bac0210",
+      "sha3_512": "67f690274717d876ff49fdc5a77cac5b72ee3d152acbb318bf8be25561ba343e4dda18bce462ad3981829720c5c50dd237e3898864350954e75cff3141404c51"
+    },
+    "LICENSE": {
+      "sha256": "8ce8b811de24f73f120ef040657f9f4949ae9b0037b477990a24143d433da6a7",
+      "sha3_512": "c6aff460291956191baa6d4ac421bb2fd4e16c5faebb6714c02a58c60ee5b4d0082318e0aeea242894cfa7732a0ffed0e926bc13c05b9c0c337b46b18d99d184"
+    },
+    "README.md": {
+      "sha256": "9765e6bb2e03ddf8475bcdb176b313c14d404701b9c2bc61cd1f581927fffba6",
+      "sha3_512": "43ad05edc45b320fc59493f9541a7ad0982e16a2355705068d4fdbd05c7f93d0e76abd1625442522135fc896a320f88946bad17fec4761fdf8ed4ab03871e66c"
+    },
+    "RKR_Crohns_IBDMDB_Proof.lean": {
+      "sha256": "c9744326fc69a505aad5a084daea14462dba853e2498a31b96a1b62e17e489eb",
+      "sha3_512": "f24b80530c5980ecdb0535bae35a4670070ef2121963f99fc11a74eb90768f3d090937319f963c76820f02caeafa1191ff282d4e4b2ec39055791ed73f5133ec"
+    },
+    "ibdmdb_subjects.json": {
+      "sha256": "33fdd2430ec836a5ca212ab7acce9c0af07c760590b4a1db10c9677dc069465a",
+      "sha3_512": "71f15e3609074fe157df126972aba3241f2b53823c61b6ac2a6e3a9aca636c1fcded546f9de2a8eefb8296d937d9bc179c8067a2db0a8338c7a6479c16b624d1"
+    },
+    "lean-toolchain": {
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "sha3_512": "592f08cda1eca619efed539bcf3e46362f446de2707397b83e6b7f0cd9931bf931be7a772618a6cbceeb5120e2198e11f827927432e83fa7f336235479ddad4c"
+    },
+    "verify_ibdmdb.py": {
+      "sha256": "89e694bd681b6d9d3e4c4ba50669bc793153e15e378d517d4fc07422047248b0",
+      "sha3_512": "cf6d4accb620caf4fae20ffdcba3ba5c782c8ee22d9297a02d7d4e312600389ee340306f2ce92441fea77d9ee1a061750f6381e46dcc322f6df9fbc683cd4599"
+    }
+  }
+}

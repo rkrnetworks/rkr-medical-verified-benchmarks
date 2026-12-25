@@ -1,0 +1,37 @@
+{
+  "schema": "RKR-PQC-MANIFEST-v1",
+  "hash_algorithms": [
+    "SHA-256",
+    "SHA3-512"
+  ],
+  "files": {
+    "CITATION.cff": {
+      "sha256": "f507dee85bff232c86c77d4a30537c94a1c2be998acd4f14f3806db0753df52e",
+      "sha3_512": "2bec7c19483258b5fb9ff1b65ccfd118c65a3fb00e33869ae9324ff610116e01ead38a7783ed12564473905b53d384beb14bf17150d02b1f092001bded2f62f0"
+    },
+    "LICENSE": {
+      "sha256": "8ce8b811de24f73f120ef040657f9f4949ae9b0037b477990a24143d433da6a7",
+      "sha3_512": "c6aff460291956191baa6d4ac421bb2fd4e16c5faebb6714c02a58c60ee5b4d0082318e0aeea242894cfa7732a0ffed0e926bc13c05b9c0c337b46b18d99d184"
+    },
+    "README.md": {
+      "sha256": "f0d704b4a89e66fe213be27a5e36cf3a8dc9c1bdb53885ac0d52da140dd416c2",
+      "sha3_512": "ba497595a94ef009845f14c4bb713414f34184fc36ade4b624cb0093799960b666eb4dfe8d85961bad7b02eab0a8511b0657828e4d5fd16e97050c50c86df11b"
+    },
+    "RKR_Crohns_AntiTNF_Proof.lean": {
+      "sha256": "a3976165a6beb075bf502c7b76e6bb45bb25e048bd06f4b33a503a2ac324fb57",
+      "sha3_512": "eacb54a2301d668241d47f268309e90db4aa84be9dfd7ed3ba703f4ee01d9319d4e80551ceeeb1098d80d6142dd1e57f133bcaa7b08c2fd2bc90cd6a4eda31b5"
+    },
+    "crohns_antitnf_cohorts.json": {
+      "sha256": "df62dfaaee0a0c0dc3315c2d589a16379cbc28dcd2feadd7aaac0cee9544368c",
+      "sha3_512": "d9bfe03330b6669688dcfe08cc064d8bd48c2c4efca4ca8962c0672ed52ce52f99a1bd92812b75496c9c0d3bf07b45e1692ec59411db3bedde4db22604918cc7"
+    },
+    "lean-toolchain": {
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "sha3_512": "592f08cda1eca619efed539bcf3e46362f446de2707397b83e6b7f0cd9931bf931be7a772618a6cbceeb5120e2198e11f827927432e83fa7f336235479ddad4c"
+    },
+    "verify_crohns_antitnf.py": {
+      "sha256": "af6c10117b4c8874e691658c818762a39268b8301770be85307f7cbb00a0b455",
+      "sha3_512": "bb57bec733013ff52ff6f0dcea95fef19d2998f3857386a4fa45bc5b0433fbb2ed5b1917ec1b41fd09c37c6b810f448068cb9f3aecc8fdc554cd0f54f8956ff1"
+    }
+  }
+}

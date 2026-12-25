@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "RKR Medical: Self-Certifying Zero-Axiom Lean 4 Proof for Crohn's / IBD Gut Microbiome Dysbiosis (HMP2 / IBDMDB, Nature 2019)"
+message: "If you use this verified HMP2/IBDMDB microbiome proof pack, please cite this release."
+type: software
+authors:
+  - family-names: "Ravipati"
+    given-names: "Ajay Kumar"
+    affiliation: "RKR Networks LLP"
+license: MIT
+date-released: "2026-12-25"
+keywords:
+  - Crohn's disease
+  - inflammatory bowel disease
+  - gut microbiome
+  - dysbiosis
+  - HMP2
+  - IBDMDB
+  - Lean 4
